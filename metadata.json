@@ -1,0 +1,6 @@
+{
+  "name": "MoodCat — ESP32 Interactive Emotion Bot",
+  "description": "Interactive simulator, wiring schematic, and Arduino C++ firmware workbench for an ESP32-powered OLED cat-bat emotion companion with VL53L0X proximity, capacitive touch, speaker audio, and 18650 power management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
